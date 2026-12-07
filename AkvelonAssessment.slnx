@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="AkvelonAssessment.Tests/AkvelonAssessment.Tests.csproj" />
   <Project Path="AkvelonAssessment/AkvelonAssessment.csproj" />
 </Solution>
